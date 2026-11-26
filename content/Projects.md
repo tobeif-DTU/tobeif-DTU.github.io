@@ -19,12 +19,25 @@ See below for some projects where you can have a nice impact. Most topics are su
 
 ### Remanufactory projects
 We're part of DTU's new national center for Remanufacturing funded by [Industriensfond](https://industriensfond.dk/), see also  [Remanufactory](https://www.dtu.dk/english/news/all-news/new-national-centre-to-fill-crucial-gap-in-denmarks-remanufacturing-efforts?id=1399b494-c350-43eb-84f4-adfac314d997). In this context we can definitely use help from motivated students pushing DTU-research in the right direction :smiley: !
-* **Design & Construction of Disassembly Stations**
-  Help us building up of physical setup here at DTU
-* **Remanufacturing assessment & Reassembly Simulation**
-  Analysis Disassemblability & Remanufacturability, incl. role of tolerances and lifecycle robustness 
-* **(Dis)assemble them all**
+* **Design & Construction of Disassembly Stations** (MSc/BSc/SC)
+  Help us building up of physical setup here at DTU, incl. automated screwing, integration with conveyor Line (through RestAPI), Tool Changers, Manipulators, etc.
+* **Design & Construction of Retractable Stoppers** (SC)
+  Although relatively simple elements, standard [Pneumatic Stoppers](https://www.woerner-gmbh.com/en/products/product-overview) are a key components for routing workpiece carriers in any conveyor line. Given that we're working on flexible and adaptable disassembly sequences (see project above) we, however, need specific solutions.  
+* **User-centric Design of manual disassembly stations** (MSc/BSc) 
+  Key ideas of the work is to systematically guide manual operations based on results from the automatic processes, e.g., through targeted visulisations, overlay 3D models, step-by-step instruction, etc. in hololens headsets. 
+* **Remanufacturing assessment** (MSc/BSc/SC)
+  Systematic Analysis of products and organisational influences on Remanufacturing (e.g., disassemblability, reman value, environmental benefits, etc.)
+* **Robust Disassembly processes at (Danfoss)[danfoss.com/en/products/dds/low-voltage-drives/ic7-drives/ic7-automation/?utm_source=Google&utm_medium=search_paid&utm_campaign=iC7_automation_always_on_iC7_automation_1a_en_2026_cidd_391009&gad_source=1&gad_campaignid=23472865867&gbraid=0AAAAA9Zf296xOCmDbJLOtsCi8iUGBeIVn&gclid=CjwKCAiAzp_YBhAJEiwASf8kHUgsr4oRDPfaA600atqbvVXV_EeipVpNn6KjgHXTf-VpcO9vdMZfOxoCiHwQAvD_BwE] & (Grundfos)[https://product-selection.grundfos.com/categories/pumps/circulator-pumps?tab=categories]** (MSc)
   implementation of really interesting research on (dis)assembly algorithms (e.g., https://assembly.csail.mit.edu/).
+
+---
+### Automated (Robust) Design Workflows
+
+* **Robust Design at LEGO** (MSc)
+* **Automated Robust Design Workflows** (MSc)
+* **CAD to Vision - synthetic data for vision training** (MSc/BSc/SC)  
+* **Context Engineering & Knowledge Graphs in AI-driven design** (MSc/BSc/SC)
+
 
 ---
 ### Simulation & Optimisation
@@ -35,7 +48,7 @@ Some of the current examples including Simulation, DoE & sampling, and surrogate
   identification of relevant/sensitive parameters on different scales (lab, pre-series, large batch) and definition of scaling relationships (based on our collaboration with [PROSYS](https://www.kt.dtu.dk/research/prosys))
 
 ---
-### Innovation Projects
+<!--### Innovation Projects
 * **Next Generation Climbing holds** 
   if you're a climbing enthusiast who'd like to be part of an innovation story looking into a new concept of climbing holds based on the detailed analysis and optimisation of polymer microstructures [Project description](/files/Sisu.pdf).
 

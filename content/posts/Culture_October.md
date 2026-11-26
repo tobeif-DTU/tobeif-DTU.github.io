@@ -3,11 +3,13 @@
 	date = 2026-10-19
 	draft = false
 	title = 'Just in case ... '
+	hiddenInHomeList = true
 	[cover]
 	image = "https://img.youtube.com/vi/RJQxzT4GAdw/maxresdefault.jpg"
 	alt = "thumbnail from video podcast"
 	relative = false
 	hiddenInSingle = true
+	hiddenInHomeList = true
 	[params]
 	  author = 'tobeif@dtu.dk'
 	  tags = ["Other", "Music"]

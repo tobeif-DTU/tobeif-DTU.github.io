@@ -3,11 +3,13 @@
 	date = 2026-08-10
 	draft = false
 	title = 'Just in case ... '
+	hiddenInHomeList = true
 	[cover]
 	image = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIDTY68ZMYG5bCaQrmjVMvdDvh6UThkTANWRSIbrXfPuk6QNIF940uCQtU&s=10"
 	alt = "Picture with motorcycle drawing"
 	relative = false
 	hiddenInSingle = true
+	hiddenInHomeList = true
 	[params]
 	  author = 'tobeif@dtu.dk'
 	  tags = ["Other", "GoodReads"]
