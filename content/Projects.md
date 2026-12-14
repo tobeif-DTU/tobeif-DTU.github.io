@@ -27,8 +27,8 @@ We're part of DTU's new national center for Remanufacturing funded by [Industrie
   Key ideas of the work is to systematically guide manual operations based on results from the automatic processes, e.g., through targeted visulisations, overlay 3D models, step-by-step instruction, etc. in hololens headsets. 
 * **Remanufacturing assessment** (MSc/BSc/SC)
   Systematic Analysis of products and organisational influences on Remanufacturing (e.g., disassemblability, reman value, environmental benefits, etc.)
-* **Robust Disassembly processes at (Danfoss)[danfoss.com/en/products/dds/low-voltage-drives/ic7-drives/ic7-automation/?utm_source=Google&utm_medium=search_paid&utm_campaign=iC7_automation_always_on_iC7_automation_1a_en_2026_cidd_391009&gad_source=1&gad_campaignid=23472865867&gbraid=0AAAAA9Zf296xOCmDbJLOtsCi8iUGBeIVn&gclid=CjwKCAiAzp_YBhAJEiwASf8kHUgsr4oRDPfaA600atqbvVXV_EeipVpNn6KjgHXTf-VpcO9vdMZfOxoCiHwQAvD_BwE] & (Grundfos)[https://product-selection.grundfos.com/categories/pumps/circulator-pumps?tab=categories]** (MSc)
-  implementation of really interesting research on (dis)assembly algorithms (e.g., https://assembly.csail.mit.edu/).
+* **Robust Disassembly processes at [Danfoss](danfoss.com/en/products/dds/low-voltage-drives/ic7-drives/ic7-automation/?utm_source=Google&utm_medium=search_paid&utm_campaign=iC7_automation_always_on_iC7_automation_1a_en_2026_cidd_391009&gad_source=1&gad_campaignid=23472865867&gbraid=0AAAAA9Zf296xOCmDbJLOtsCi8iUGBeIVn&gclid=CjwKCAiAzp_YBhAJEiwASf8kHUgsr4oRDPfaA600atqbvVXV_EeipVpNn6KjgHXTf-VpcO9vdMZfOxoCiHwQAvD_BwE) & [Grundfos](https://product-selection.grundfos.com/categories/pumps/circulator-pumps?tab=categories)** (MSc)
+  One of the key questions for companies is often not only whether, but also how to disassemble components without any additional damage. Based in Robust Design thinking, the aim is consequently to improve/developed more consistent disassembly processes.
 
 ---
 ### Automated (Robust) Design Workflows
